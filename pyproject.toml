@@ -9,7 +9,7 @@ keywords = ["ableton", "ableton-live", "ableton-live-12", "ableton-mcp", "mcp", 
             "audio-analysis", "techno"]
 requires-python = ">=3.10"
 authors = [{name = "Olivier Cedrati"}]
-license = {text = "MIT"}
+license = {text = "MIT AND CC-BY-NC-4.0"}
 classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: Multimedia :: Sound/Audio",

@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: CC-BY-NC-4.0
+# Copyright (c) 2025-2026 Olivier Cedrati
+# This file (the Cedra module) is licensed under CC BY-NC 4.0, not MIT: see
+# LICENSE-CEDRA. Non-commercial use only; music made with it is unrestricted.
 """Structured humanization: quasi-periodic rhythms and micro-variations.
 
 Random humanization adds noise: every note moves independently, so nothing

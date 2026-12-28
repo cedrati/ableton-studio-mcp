@@ -9,7 +9,7 @@
 
 By **Olivier Cedrati** ([@cedrati](https://github.com/cedrati)).
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/cedrati/ableton-studio-mcp/blob/main/LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/cedrati/ableton-studio-mcp/blob/main/LICENSE) [![Cedra module: CC BY-NC 4.0](https://img.shields.io/badge/Cedra%20module-CC%20BY--NC%204.0-lightgrey.svg)](https://github.com/cedrati/ableton-studio-mcp/blob/main/LICENSE-CEDRA)
 [![PyPI](https://img.shields.io/pypi/v/ableton-studio-mcp?cacheSeconds=3600)](https://pypi.org/project/ableton-studio-mcp/)
 ![Remote Script](https://img.shields.io/badge/Remote%20Script-2.6.0-blue)
 ![Live](https://img.shields.io/badge/Ableton%20Live-11%20%7C%2012-black)
@@ -397,9 +397,20 @@ The only files the tools write are on your machine (recordings you ask for, temp
 
 - **Author:** Olivier Cedrati ([@cedrati](https://github.com/cedrati)). Report issues on [cedrati/ableton-studio-mcp](https://github.com/cedrati/ableton-studio-mcp/issues).
 - **Thanks:** Ableton Studio MCP began as a fork of [ableton-mcp](https://github.com/ahujasid/ableton-mcp) by [Siddharth Ahuja](https://x.com/sidahuj), which first connected Live to AI assistants through MCP. Since 2.0 it is an independent codebase, rewritten from the ground up (versions 1.x remain available under their original license).
-- **Cedra:** structured humanization (`quasiperiodic_rhythm`, the `humanize_structured` operation) is built on the Cedra constant and its mathematical notes, from [cedrati/cedra](https://github.com/cedrati/cedra) by Olivier Cedrati. That work has its own license, [Creative Commons Attribution-NonCommercial 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0): reusing it requires crediting Olivier Cedrati and excludes commercial use. The implementation in this repository (`quasiperiodic.py`) is covered by the MIT License below.
+- **Cedra:** structured humanization (`quasiperiodic_rhythm`, the `humanize_structured` operation) is built on the Cedra constant and its mathematical notes, from [cedrati/cedra](https://github.com/cedrati/cedra) by Olivier Cedrati.
 
-MIT License. Copyright (c) 2026 Olivier Cedrati. See [LICENSE](https://github.com/cedrati/ableton-studio-mcp/blob/main/LICENSE). This is a third-party integration, not made or endorsed by Ableton.
+### Licenses
+
+| What | License | Commercial use |
+| --- | --- | --- |
+| **Music you make** with Ableton Studio MCP, including with the Cedra rotations | Yours | **Yes**, freely: no permission, fee or royalty. A mention of Cedra is welcome, not required |
+| **The Cedra module**, `ableton_studio_mcp/quasiperiodic.py` | [CC BY-NC 4.0](https://github.com/cedrati/ableton-studio-mcp/blob/main/LICENSE-CEDRA) | **No**: it may not be integrated into, or sold as part of, a commercial product or service. Credit Olivier Cedrati |
+| **Everything else** in this repository | [MIT](https://github.com/cedrati/ableton-studio-mcp/blob/main/LICENSE) | Yes, keeping the copyright and license notice |
+
+- Please do not use the name "Cedra" for a commercial product or service. For commercial licensing of Cedra: olivier@cedrati.fr.
+- Versions up to and including 2.6.1 were released entirely under MIT and keep that license. The Cedra module is under CC BY-NC 4.0 from the next release.
+
+Copyright (c) 2025-2026 Olivier Cedrati. This is a third-party integration, not made or endorsed by Ableton.
 
 ---
 

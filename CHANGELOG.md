@@ -6,6 +6,10 @@ Since 2.0 one version number covers the server and the Live control surface; the
 
 ## Unreleased
 
+### Changed
+
+- **License of the Cedra module.** `ableton_studio_mcp/quasiperiodic.py` (the Cedra constant, its rotations and structured humanization) is now under CC BY-NC 4.0 ([LICENSE-CEDRA](LICENSE-CEDRA)), like [cedrati/cedra](https://github.com/cedrati/cedra): non-commercial use only. Everything else stays under MIT. Music made with the tools, Cedra included, remains free to release and monetize. Versions up to 2.6.1 keep their MIT license. See the license table in the README.
+
 ### Added
 
 - README: Glama badge linking to the server page on the Glama MCP directory.
