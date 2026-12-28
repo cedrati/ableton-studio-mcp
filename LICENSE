@@ -1,6 +1,11 @@
 MIT License
 
-Copyright (c) 2026 Olivier Cedrati
+Copyright (c) 2025-2026 Olivier Cedrati
+
+Scope: this license covers everything in this repository except the file
+ableton_studio_mcp/quasiperiodic.py (the Cedra module), which is licensed
+under CC BY-NC 4.0 from version 2.6.2: see LICENSE-CEDRA. Versions up to and
+including 2.6.1 were released entirely under the MIT License.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
