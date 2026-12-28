@@ -11,6 +11,7 @@ Server only: no new control surface, nothing to reinstall in Live.
 ### Changed
 
 - **License of the Cedra module.** `ableton_studio_mcp/quasiperiodic.py` (the Cedra constant, its rotations and structured humanization) is now under CC BY-NC 4.0 ([LICENSE-CEDRA](LICENSE-CEDRA)), like [cedrati/cedra](https://github.com/cedrati/cedra): non-commercial use only. Everything else stays under MIT. Music made with the tools, Cedra included, remains free to release and monetize. Versions up to 2.6.1 keep their MIT license. See the license table in the README.
+- `LICENSE` now states its scope (everything except the Cedra module); the PyPI classifier "OSI Approved :: MIT License" is removed and the website no longer calls the project open source.
 
 ### Added
 
