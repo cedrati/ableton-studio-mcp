@@ -408,7 +408,7 @@ The only files the tools write are on your machine (recordings you ask for, temp
 | **Everything else** in this repository | [MIT](https://github.com/cedrati/ableton-studio-mcp/blob/main/LICENSE) | Yes, keeping the copyright and license notice |
 
 - Please do not use the name "Cedra" for a commercial product or service. For commercial licensing of Cedra: olivier@cedrati.fr.
-- Versions up to and including 2.6.1 were released entirely under MIT and keep that license. The Cedra module is under CC BY-NC 4.0 from the next release.
+- Versions up to and including 2.6.1 were released entirely under MIT and keep that license. The Cedra module is under CC BY-NC 4.0 from 2.6.2.
 
 Copyright (c) 2025-2026 Olivier Cedrati. This is a third-party integration, not made or endorsed by Ableton.
 

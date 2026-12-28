@@ -5,7 +5,7 @@ Copyright (c) 2025-2026 Olivier Cedrati
 
 This license covers the file ableton_studio_mcp/quasiperiodic.py (the Cedra
 constant, its rotations and the structured humanization built on them),
-from the first release after Ableton Studio MCP 2.6.1. Versions up to and
+from Ableton Studio MCP 2.6.2. Versions up to and
 including 2.6.1 were released under the MIT License and keep it.
 Everything else in this repository is under the MIT License (see LICENSE).
 
